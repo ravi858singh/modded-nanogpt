@@ -1,5 +1,6 @@
 # Modded-NanoGPT
 
+Built on top of Keller Jordan's modded-nanogpt
 This is a variant of the [PyTorch GPT-2 trainer](https://github.com/karpathy/llm.c/blob/master/train_gpt2.py) from
 Andrej Karpathy's [llm.c](https://github.com/karpathy/llm.c) repo. It:
 * Trains 2x more efficiently (taking only 5B tokens instead of 10B to reach the same validation loss).
